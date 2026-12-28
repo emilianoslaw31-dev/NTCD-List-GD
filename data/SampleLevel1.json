@@ -7,5 +7,12 @@
     "verification": "https://youtu.be/ykJIpl7NtGM?si=l-1JjASsi8NOtX1S",
     "percentToQualify": 60,
     "password": "Not Copyable",
-    "records": []
+    "records": [
+        {
+            "user": "Sssound",
+            "link": "https://youtu.be/boH1Ge9RSfo?si=8Gmk9eA9e-ESf6PM",
+            "percent": 100,
+            "hz": 180
+        }
+    ]
 }
